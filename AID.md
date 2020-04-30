@@ -1,0 +1,1 @@
+An **account id** uniquely identifies a player (gender F and M) or server account (gender S) not only inside the database, but also in inter-server communication and in associations of data with an account, such as [account variables](Variables). In-game it is mostly used as a [game id](GID). It should not be confused with [character id](CID) which identifies a character.

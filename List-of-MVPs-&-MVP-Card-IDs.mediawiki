@@ -1,0 +1,271 @@
+{| class="wikitable"
+! style="text-align: center;" | Monster ID
+! style="text-align: center;" | Monster Name
+! style="text-align: center;" | Card ID
+! style="text-align: center;" | Card Name
+|-
+
+| 1038
+| Osiris
+| 4144
+| Osiris Card
+|-
+
+| 1039
+| Baphomet
+| 4147
+| Baphomet Card
+|-
+
+| 1046
+| Doppelganger
+| 4142
+| Doppelganger Card
+|-
+
+| 1059
+| Mistress
+| 4132
+| Mistress Card
+|-
+
+| 1086
+| Golden Thief Bug
+| 4128
+| Golden Thiefbug Card
+|-
+
+| 1087
+| Orc Hero
+| 4143
+| Orc Hero Card
+|-
+
+| 1112
+| Drake
+| 4137
+| Drake Card
+|-
+
+| 1115
+| Eddga
+| 4123
+| Eddga Card
+|-
+
+| 1147
+| Maya
+| 4146
+| Maya Card
+|-
+
+| 1150
+| Moonlight Flower
+| 4131
+| Moonlight Flower Card
+|-
+
+| 1157
+| Pharaoh
+| 4148
+| Pharaoh Card
+|-
+
+| 1159
+| Phreeoni
+| 4121
+| Phreeoni Card
+|-
+
+| 1190
+| Orc Lord
+| 4135
+| Orc Lord Card
+|-
+
+| 1251
+| Stormy Knight
+| 4318
+| Stormy Knight Card
+|-
+
+| 1252
+| Hatii
+| 4324
+| Hatii Card
+|-
+
+| 1272
+| Dark Lord
+| 4168
+| Dark Lord Card
+|-
+
+| 1312
+| Turtle General
+| 4305
+| Turtle General Card
+|-
+
+| 1373
+| Lord of the Dead
+| 4276
+| Lord of The Dead Card
+|-
+
+| 1389
+| Dracula
+| 4134
+| Dracula
+|-
+
+| 1418
+| Evil Snake Lord
+| 4330 
+| Dark Snake Lord Card
+|-
+
+| 1492
+| Incantation Samurai
+| 4263
+| Incantation Samurai Card
+|-
+
+| 1511
+| Amon Ra
+| 4236
+| Amon Ra Card
+|-
+
+| 1583
+| Tao Gunka
+| 4302
+| Tao Gunka Card
+|-
+
+| 1623
+| RSX-0806
+| 4342
+| RSX-0806 Card
+|-
+
+| 1630
+| White Lady
+| 4372
+| White Lady Card
+|-
+
+| 1646
+| Lord Knight Seyren
+| 4357
+| Lord Knight Card
+|-
+
+| 1647
+| Assassin Cross Eremes
+| 4359
+| Assassin Cross Card
+|-
+
+| 1648
+| Whitesmith Howard
+| 4361
+| MasterSmith Card
+|-
+
+| 1649
+| High Priest Margaretha
+| 4363
+| High Priest Card
+|-
+
+| 1650
+| Sniper Cecil
+| 4367
+| Sniper Card
+|-
+
+| 1651
+| High Wizard Kathryne
+| 4365
+| High Wizard Card
+|-
+
+| 1658
+| Egnigem Cenia
+| 4352
+| Boss Egnigem Card
+|-
+
+| 1685
+| Vesper
+| 4374
+| Vesper Card
+|-
+
+| 1688
+| Lady Tanee
+| 4376
+| Lady Tanee Card
+|-
+
+| 1708
+| Memory of Thanatos
+| 4399
+| Memory of Thanatos Card
+|-
+
+| 1719
+| Detardeurus
+| 4386
+| Detardeurus Card
+|-
+
+| 1734
+| Kiel D-01
+| 4403
+| Kiel-D-01 Card
+|-
+
+| 1751
+| Valkyrie Randgris 
+| 4407
+| Randgris Card
+|-
+
+| 1768
+| Gloom Under Night
+| 4408
+| Gloom Under Night Card
+|-
+
+| 1779
+| Ktullanux
+| 4419
+| Ktullanux Card
+|-
+
+| 1785
+| Atroce
+| 4425
+| Atroce Card
+|-
+
+| 1832
+| Ifrit
+| 4430
+| Ifrit Card
+|-
+
+| 1871
+| Fallen Bishop Hibram
+| 4441
+| Fallen Bishop Card
+|-
+
+| 1874
+| Beelzebub
+| 4145
+| Berzebub Card
+|-
+|}

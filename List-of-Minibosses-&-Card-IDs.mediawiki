@@ -1,0 +1,242 @@
+{| class="wikitable"
+! style="text-align: center;" | Monster ID
+! style="text-align: center;" | Monster Name
+! style="text-align: center;" | Card ID
+! style="text-align: center;" | Card Name
+! style="text-align: center;" | Slot
+|-
+| 1089
+| Toad
+| 4306
+| Toad Card
+| Garment
+|-
+| 1090
+| Mastering
+| 4197
+| Mastering Card
+| Garment
+|-
+| 1091
+| Dragon Fly
+| 4179
+| Dragon Fly Card
+| Garment
+|-
+| 1092
+| Vagabond Wolf
+| 4183
+| Vagabond Wolf Card
+| Garment
+|-
+| 1093
+| Eclipse
+| 4266
+| Eclipse Card
+| Garment
+|-
+| 1096
+| Angeling
+| 4054
+| Angeling Card
+| Armor
+|-
+| 1120
+| Ghostring
+| 4047
+| Ghostring Card
+| Armor
+|-
+| 1198
+| Dark Priest
+| 4171
+| Dark Priest Card
+| Weapon
+|-
+| 1203
+| Mysteltainn
+| 4207
+| Mysteltainn Card
+| Shield
+|-
+| 1204
+| Ogretooth
+| 4254
+| Ogretooth Card
+| Shield
+|-
+| 1205
+| Executioner
+| 4250
+| Executioner Card
+| Shield
+|-
+| 1259
+| Gryphon
+| 4163
+| Gryphon Card
+| Weapon 
+|-
+| 1262
+| Mutant Dragonoid
+| 4203
+| Mutant Dragonoid Card
+| Weapon
+|-
+| 1283
+| Chimera
+| 4300
+| Chimera Card
+| Armor 
+|-
+| 1289
+| Maya Purple
+| 4198
+| Maya Purple Card
+| Headgear
+|-
+| 1295
+| Owl Baron
+| 4238
+| Owl Baron Card
+| Accessory
+|-
+| 1302
+| Dark Illusion
+| 4169
+| Dark Illusion Card
+| Headgear
+|-
+| 1307
+| Cat o' Nine Tails
+| 4290
+| Cat O' Nine Tails Card
+| Footgear
+|-
+| 1320
+| Owl Duke
+| 4237
+| Owl Duke Card
+| Accessory
+|-
+| 1388
+| Archangeling
+| 4241
+| Arc Angeling Card
+| Headgear
+|-
+| 1582
+| Deviling
+| 4174
+| Deviling Card
+| Garment
+|-
+| 1681
+| Gemini-S58
+| 4354
+| Gemini-S58 Card
+| Headgear
+|-
+| 1700
+| Dame of Sentinel
+| 4392
+| Dame of Sentinel Card
+| Armor
+|-
+| 1701
+| Mistress of Shelter
+| 4393
+| Mistress of Shelter Card
+| Armor
+|-
+| 1702
+| Baroness of Retribution
+| 4391
+| Baroness of Retribution Card
+| Accessory
+|-
+| 1703
+| Lady Solace
+| 4394
+| Lady Solace Card
+| Weapon 
+|-
+| 1704
+| Odium of Thanatos
+| 4396
+| Odium of Thanatos Card
+| Footgear
+|-
+| 1705
+| Despero of Thanatos
+| 4397
+| Despero of Thanatos Card
+| Shield
+|-
+| 1706
+| Maero of Thanatos
+| 4395
+| Maero of Thanatos Card
+| Weapon
+|-
+| 1707
+| Dolor of Thanatos
+| 4398
+| Dolor of Thanatos Card
+| Weapon
+|-
+| 1720
+| Hydrolancer
+| 4384
+| Hydrolancer Card
+| Accessory 
+|-
+| 1754/1755
+| Skeggiold
+| 4406
+| Skeggiold Card
+| Weapon
+|-
+| 1783
+| Galion
+| 4423
+| Galion Card
+| Accessory
+|-
+| 1829
+| Sword Guardian
+| 4427
+| Sword Guardian Card
+| Weapon
+|-
+| 1830
+| Bow Guardian
+| 4428
+| Bow Guardian Card
+| Weapon
+|-
+| 1831
+| Salamander
+| 4429
+| Salamander Card
+| Garment
+|-
+| 1833
+| Kasa
+| 4431
+| Kasa Card
+| Garment
+|-
+| 1839
+| Byorgue
+| 4426
+| Byorgue Card
+| Armor
+|-
+| 1870
+| Necromancer
+| 4440
+| Necromancer Card
+| Weapon
+|-
+|}
