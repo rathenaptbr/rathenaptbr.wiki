@@ -1,4 +1,4 @@
-# Bem-vindo ao rAthena
+# Bem-vindo ao rAthenaptbr
 
 O rAthena é um projeto de [open-source](http://en.wikipedia.org/wiki/Open_source) aberto que emula um [RO Online](http://en.wikipedia.org/wiki/Ragnarok_Online) [Servidor](http://en.wikipedia.org/wiki/Server). É escrito na linguagem de programação C ++ e é controlado por versão via Git.
 
